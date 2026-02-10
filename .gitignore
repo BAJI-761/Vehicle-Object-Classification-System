@@ -1,0 +1,27 @@
+# Data
+data/
+
+# Models
+models/*.h5
+models/*.keras
+!models/best_overall_model.keras
+!models/class_names.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
